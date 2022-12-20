@@ -14,12 +14,11 @@ TODO: workflow mermaid diagram
 2. [[The syntax]]
 3. [[How to compile]]
 4. [[How to simulate]]
-5. [[Examples]]
-   1. [[Basic examples]]
-   2. [[Advanced examples]]
-6. [[Tutorials]]
-7. [[Halfway files (XML, JSON, Bin...)]]
-8. [[Related works]]
+5. [[Basic examples]]
+6. [[Advanced examples]]
+7. [[Tutorials]]
+8. [[Halfway files (XML, JSON, Bin...)]]
+9. [[Related works]]
 
 
 
