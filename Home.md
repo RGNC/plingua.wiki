@@ -4,12 +4,11 @@ P-Lingua is a programming language for [membrane computing](https://doi.org/10.1
 
 Moving from P-Lingua 4.0 to 5.0 was a big challenge, we did a complete redesign of the software, focusing on efficiency and flexibility, while maintaining retro-compatibility. Please, read the foundational paper [here](https://doi.org/10.1016/j.ins.2021.12.003).
 
-
 ***
 
 # Index
 
-## [[The P-Lingua language]]
+1. [[The P-Lingua language]]
 
 
 
