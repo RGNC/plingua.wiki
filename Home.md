@@ -6,7 +6,6 @@ Moving from P-Lingua 4.0 to 5.0 was a big challenge, we did a complete redesign 
 
 TODO: workflow mermaid diagram
 
-
 ***
 
 # Index
@@ -16,13 +15,13 @@ TODO: workflow mermaid diagram
 3. [[How to compile]]
 4. [[How to simulate]]
 5. [[Examples]]
-  1. [[Basic examples]]
-  2. [[Advanced examples]]
+   1. [[Basic examples]]
+   2. [[Advanced examples]]
 6. [[Tutorials]]
 7. [[Halfway files]]
-  1. [[XML]]
-  2. [[JSON]]
-  3. [[Bin]]
+   1. [[XML]]
+   2. [[JSON]]
+   3. [[Bin]]
 8. [[Related works]]
 
 
