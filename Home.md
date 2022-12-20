@@ -17,7 +17,7 @@ TODO: workflow mermaid diagram
 5. [[Basic examples]]
 6. [[Advanced examples]]
 7. [[Tutorials]]
-8. [[Halfway files (XML, JSON, Bin...)]]
+8. [[Halfway files (XML, JSON, BIN...)]]
 9. [[Related works]]
 
 
