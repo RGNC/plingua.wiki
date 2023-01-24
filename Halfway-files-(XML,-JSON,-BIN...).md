@@ -1,6 +1,8 @@
 
 # XML, JSON
 
+> **Note**: These formats are not supposed to be human-readable, so expect no mercy 😃. If you plan to use them, good luck!
+
 ## General structure
 ```
 cereal > file  
