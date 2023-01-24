@@ -1,6 +1,32 @@
 
 # XML, JSON
 
+## General structure
+```
+cereal > file  
+         ◦ header  
+         ◦ version
+                  ◦ psystem
+                  ∗ objects
+                  ∗ labels
+                  ∗ features
+                  ∗ strings
+                  ∗ max multiplicity
+                  ∗ model > id
+                  ∗ semantics
+                  ∗ structure
+                           ⋆ charge
+                           ⋆ label
+                           ⋆ children > valuei > charge, label, children
+                  ∗ multisets
+                  ∗ rules
+                           ⋆ left hand rule
+                           ⋆ arrow
+                           ⋆ right hand rule
+                           ⋆ features
+```
+
+
 ## Features
 
 During the definition of the model we can add one of the key points *P-Lingua* 5.0 introduces: the use of **features**. To include a feature while defining the syntax of a rule, we just have to use the command `@ name(type)` at the end of the rule, just like in the following examples:
