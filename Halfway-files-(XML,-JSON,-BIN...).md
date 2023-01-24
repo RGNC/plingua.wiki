@@ -3,6 +3,15 @@
 
 ## Features
 
+During the definition of the model we can add one of the key points *P-Lingua* 5.0 introduces: the use of **features**. To include a feature while defining the syntax of a rule, we just have to use the command `@ name(type)` at the end of the rule, just like in the following examples:
+
+```pl5
+[ u -> v ]’h @ sc(int_t);.
+[ u -> v ]’h @ sc(int_t), name(string);
+```
+
+This will be translated as:
+
 ```xml
 <features size="dynamic">
 <value0>
@@ -25,6 +34,20 @@
 </value>
 </value0>
 </features>
+```
+
+Note that every rule has, *per se*, one feature, which identifies the pattern it follows. In this particular case, this rule would have 2 features, being the second one the feature manually defined by the user.
+
+## Semantics
+
+```pl5
+@model(example_model) = evolution, @1{communication};
+```
+
+becomes
+
+```
+
 ```
 
 # BIN
